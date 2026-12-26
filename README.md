@@ -1,112 +1,57 @@
-# Hi, I'm ChenJiu
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/workspace-night.png">
+  <img src="./assets/workspace-day.png" width="100%" alt="ChenJiu 的像素工作台，窗边有一只猫、一台显示器和一组家用服务器">
+</picture>
 
-也可以叫我陈酒。
-软件工程专业背景，长期关注 Web 开发、微信小程序、服务器部署、个人基础设施搭建与数字产品实践。
+我是 **陈酒**，[SolMellow](https://github.com/solmellow-studio) 的开发者。
 
-我喜欢把技术真正跑起来：从页面设计、前后端开发，到服务器部署、域名、HTTPS、反向代理、远程维护和项目上线，我更愿意通过完整链路理解系统，而不是只停留在概念层面。
+我做过微信里的商城，也给自己的随身 Wi-Fi 写了个桌面工具。家里还有一套小型服务器，平时用来跑服务、试部署，遇到值得记下来的问题就写进[个人技术库](https://www.chenjiuz.com/)。
 
----
+## 作品选集
 
-## About Me
+<table>
+  <tr>
+    <td align="center" width="76"><img src="./assets/f50.png" width="48" alt=""></td>
+    <td><strong><a href="https://github.com/chenjiuz/f50-monitor">F50 Monitor</a></strong>　<sub>Windows · Electron · Vite</sub><br>
+    看一眼桌面就知道中兴 F50 还剩多少流量。把悬浮窗拖到屏幕边缘，它就缩成一枚小胶囊。</td>
+  </tr>
+  <tr>
+    <td align="center" width="76"><img src="./assets/store.png" width="48" alt=""></td>
+    <td><strong><a href="https://www.chenjiuz.com/projects/wechat-miniapp/">润泽源电商平台</a></strong>　<sub>已上线 · Vue 3 · Express · MySQL</sub><br>
+    顾客在微信里选购、付款，运营人员在后台发货、处理退款。两边看到的是同一笔订单的进度。</td>
+  </tr>
+  <tr>
+    <td align="center" width="76"><img src="./assets/agent.png" width="48" alt=""></td>
+    <td><strong><a href="https://www.chenjiuz.com/projects/agentflow-oa/">AgentFlow OA</a></strong>　<sub>开发测试中 · Next.js · LLM</sub><br>
+    说一句「明天下午想请假」，助手会追问缺少的信息，整理成申请单。本人确认后，申请才会发给主管。</td>
+  </tr>
+  <tr>
+    <td align="center" width="76"><img src="./assets/homelab.png" width="48" alt=""></td>
+    <td><strong><a href="https://www.chenjiuz.com/projects/homelab/">HomeLab</a></strong>　<sub>OpenWrt · PVE · Ubuntu Server</sub><br>
+    从家里的光猫一路追到虚拟机，看看软路由、NAS 和应用服务怎么连在一起，以及我如何远程维护它们。</td>
+  </tr>
+</table>
 
-* 软件工程专业背景
-* 个人技术库：chenjiuz.com
-* 正在持续积累真实项目、工程经验与部署经验
-* 关注方向：Web 应用、小程序、后台管理系统、数字产品、个人服务器与自托管服务
-* 习惯通过完整项目理解技术，从需求拆解、功能开发到部署上线持续沉淀经验
+[更多项目 →](https://www.chenjiuz.com/projects/)
 
----
+## 技术笔记
 
-## Tech Stack
+- [一笔订单要写入多张表，中途失败了怎么办？](https://www.chenjiuz.com/notes/data-consistency/)
+- [同一个域名下，Nginx 怎么区分静态页面和 API 请求？](https://www.chenjiuz.com/notes/nginx-reverse-proxy/)
+- [输入域名后，浏览器怎么找到服务器并建立 HTTPS 连接？](https://www.chenjiuz.com/notes/https-dns/)
 
-### Frontend
+<details>
+<summary>更多开发经历与常用工具</summary>
 
-Vue 3 / Vite / React / Next.js / TypeScript / JavaScript / HTML / CSS / SCSS
+我学的是软件工程。做[编程学习支持系统](https://www.chenjiuz.com/projects/learning-system/)时，我把初学者需要的工具、环境配置和入门文档放在了一起。做[校园运动会管理系统](https://www.chenjiuz.com/projects/sports-meet/)时，重点是让学生、裁判和管理员各自完成报名、成绩录入和赛事管理。
 
-### Backend
+- **界面**　React、Next.js、Vue 3、TypeScript、Vite、SCSS
+- **服务端**　Node.js、Express、Java、Spring Boot、MyBatis、MySQL
+- **微信小程序**　云开发、商品展示、购物车和订单流程
+- **部署与维护**　Ubuntu Server、Nginx、PM2、PVE、ZeroTier、DDNS
 
-Node.js / Express / Spring Boot / Java / REST API
-
-### Database
-
-MySQL / 云开发数据库
-
-### Deployment & Infrastructure
-
-Ubuntu Server / Nginx / PVE / ZeroTier / DDNS / HTTPS / Linux 服务部署
-
-### Mini Program
-
-微信小程序 / 云开发 / 小程序商城 / 微信生态业务流程
-
----
-
-## Projects
-
-### chenjiuz.com
-
-个人技术库与项目作品展示站。
-用于沉淀个人项目、技术笔记、学习资源与长期实践记录。
-
-### 编程学习支持系统
-
-一个面向编程初学者的学习支持平台，围绕工具获取、环境配置、入门引导、技术文档、动态更新与收藏功能组织完整学习流程。
-
-技术栈：Vue 3 / Node.js / Express / MySQL / Python
-
-### HomeLab 家庭服务器与网络部署实践
-
-以家庭网络为入口，搭建软路由、虚拟化、NAS、远程访问、DDNS、HTTPS 与服务器部署环境，用于承载个人项目和服务实验。
-
-技术栈：OpenWrt / PVE / Ubuntu Server / Nginx / ZeroTier / MySQL
-
-### 校园运动会管理系统
-
-一个面向校园运动会场景的管理系统，包含用户管理、赛事管理、报名管理、成绩录入、公告新闻、资源管理与权限控制等功能。
-
-技术栈：Spring Boot / Java / MyBatis / MySQL / Vue 3 / Element Plus
-
-### 微信小程序商城实践
-
-完成小程序商城 MVP，包括首页、分类、购物车、我的页面、商品展示、订单入口、品牌信息与基础业务闭环。
-
-技术栈：微信小程序 / 云开发 / SCSS / TypeScript
+</details>
 
 ---
 
-## What I'm Learning
-
-我正在持续学习和实践：
-
-* 更清晰的前端组件化与页面结构设计
-* 更稳定的后端接口设计与数据库建模
-* 更完整的项目部署、运维与远程维护流程
-* 更适合真实业务的产品拆解与交付方式
-* 更系统的个人技术内容沉淀
-
----
-
-## My Thinking
-
-我相信技术学习不只是记住概念，而是把一个系统从零搭起来，遇到问题，定位问题，解决问题，然后把经验沉淀下来。
-
-对我来说，真正有价值的学习是：
-
-* 能解释原理
-* 能跑通流程
-* 能定位问题
-* 能复用经验
-* 能长期维护
-
----
-
-
-
-## Contact
-
-* Website: https://www.chenjiuz.com
-* GitHub: https://github.com/chenjiuz
-
----
-
-> Building, learning, deploying, and documenting.
+[陈酒个人技术库](https://www.chenjiuz.com/)　·　[全部笔记](https://www.chenjiuz.com/notes/)　·　[SolMellow 官网](https://solmellow.com/)
